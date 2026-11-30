@@ -1,0 +1,55 @@
+server:
+  port: ${PORT:8080}
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: buglens
+  datasource:
+    # H2 file database for local development. Docker sets DB_URL to PostgreSQL.
+    url: ${DB_URL:jdbc:h2:file:./data/buglens;AUTO_SERVER=TRUE}
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          batch_size: 100
+        order_inserts: true
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+app:
+  jwt:
+    # Must be at least 32 characters. Always override in production.
+    secret: ${JWT_SECRET:buglens-local-development-secret-change-me-0123456789}
+    expiration-minutes: ${JWT_EXPIRATION_MINUTES:1440}
+  ai:
+    base-url: ${AI_SERVICE_URL:http://localhost:8000}
+    timeout-seconds: ${AI_TIMEOUT_SECONDS:180}
+  github:
+    api-url: ${GITHUB_API_URL:https://api.github.com}
+    # Optional. Raises the rate limit from 60 to 5000 requests/hour and allows private repos.
+    token: ${GITHUB_TOKEN:}
+  storage:
+    root: ${STORAGE_ROOT:./data/projects}
+    max-file-bytes: 1048576
+    max-files: 5000
+    max-total-bytes: 209715200
+    max-analysis-file-bytes: 307200
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:4173}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.buglens: INFO

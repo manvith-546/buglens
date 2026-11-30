@@ -1,0 +1,29 @@
+Copyright (c) 2026 Manvith (https://github.com/manvith-546). All rights reserved.
+
+BugLens, including its source code, documentation, user interface designs,
+screenshots, sample data and every other file in this repository (together,
+"the Software"), is the property of the copyright holder named above.
+
+NO LICENSE IS GRANTED. Viewing this repository on GitHub, as GitHub's Terms of
+Service allow, does not give you any right to use it. Without prior written
+permission from the copyright holder you may not:
+
+  - copy, reproduce or download the Software for use elsewhere;
+  - modify it or create derivative works from it;
+  - publish, distribute, sublicense, sell, rent or host it;
+  - use any part of it in another project, product or service;
+  - submit any part of it, under any name, as coursework, a college or
+    university project, a competition entry or a portfolio piece.
+
+To ask for permission, open an issue at
+https://github.com/manvith-546/buglens/issues.
+
+Third-party libraries that the Software downloads at build time (for example
+Spring Boot, FastAPI and React) are not part of this repository and remain
+under their own licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

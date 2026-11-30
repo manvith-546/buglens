@@ -1,0 +1,32 @@
+# secrets
+.env
+*.local
+
+# Java
+backend/target/
+backend/data/
+*.class
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# Tools and logs from the start scripts
+.tools/
+.logs/
+frontend/e2e/shots/
