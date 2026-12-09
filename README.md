@@ -8,6 +8,9 @@ gives it a **health score**, lists **bugs and security issues with exact line nu
 It reads **50+ programming languages** (61 counting markup and infrastructure files), and every user has a
 **private history** of everything they ran.
 
+**▶ Live demo:** https://manvith-546.github.io/buglens/ (opens in Chrome or any browser; runs entirely in the
+browser on sample projects; create your own account or press **Open the sample workspace**)
+
 **Stack:** Java 17 · Spring Boot 3 · Python 3.11+ · FastAPI · React 19 · GitHub REST API · any LLM (Groq, Ollama, OpenAI, Anthropic, Gemini)
 
 ![Dashboard](docs/screenshots/01-dashboard.png)
